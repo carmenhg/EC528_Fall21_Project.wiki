@@ -15,7 +15,7 @@ Once each node stores their share of URLs, the data processing part begins. This
 1. Chunk: Partition images into chunks. 
 2. Shuffle: Shuffle chunks into correct worker inside the node.  
 
-The chunking part of the code also includes building the correct final image that we want to process. A detailed section on this can be found in the page title "Image Alignment".
+The chunking part of the code also includes building the correct final image that we want to process. A detailed section on this can be found in the page title `Image Alignment`.
 
 The following image shows a close up on chunk and shuffle activities in a node with its workers.
 
