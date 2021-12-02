@@ -1,4 +1,5 @@
-# Image Alignment 
+<H1> Image Alignment <H1>
+
 ## How satellite images are processed to obtain the desired coordinates in an area of land
 These remotely sensed images are captured by satelites. Satelites have noise, which in this case means that the images doesn't exactly capture the grid we want to study. For this, the prototype must do an alignment process to prepare the correct image we want to process and have as input to the machine learning model. We know a few things about the images:
 
@@ -9,7 +10,7 @@ These remotely sensed images are captured by satelites. Satelites have noise, wh
 
 With this information the prototype specifies a **nan** array that will serve as the main point for the images to align to it. 
 
-HERE ADD VISUALIZATION OF WHAT THE PROTOTTYPE IS TRYING TO DO 
+<img src ="Images/Nan.png" style="height: 450px; width:500px;"/>
 
 ```python
 time = xr.Variable('time', ['19700101']+index_time_from_filenames(filenames))

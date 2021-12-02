@@ -1,6 +1,6 @@
 Welcome to the EC528_Fall21_Project wiki!
 
-# Project: Remotely sensed data processing with Ray 
+<H1> Project: Remotely sensed data processing with Ray <H1>
 
 ## Team: Pujan Paudel, Carmen Hurtado, Jean Marc Achkar
 
